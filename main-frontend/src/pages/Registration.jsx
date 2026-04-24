@@ -1,10 +1,9 @@
 import { useState } from "react";
 import { HiOutlineIdentification, HiOutlineCheckCircle, HiOutlineClock, HiOutlineExclamation, HiOutlinePlus } from "react-icons/hi";
-import StatsCard from "../components/StatsCard";
-import DataTable from "../components/DataTable";
-import Card from "../components/Card";
-import RegistrationForm from "../components/RegistrationForm";
-import { registrations } from "../services/mockData";
+import StatsCard from "../components/ui/StatsCard";
+import DataTable from "../components/ui/DataTable";
+import Card from "../components/ui/Card";
+import RegistrationForm from "../components/forms/RegistrationForm";
 
 const columns = [
   { key: "id", label: "Reg ID" },
@@ -20,9 +19,9 @@ const columns = [
 export default function Registration() {
   const [showForm, setShowForm] = useState(false);
 
-  const enrolled = registrations.filter((r) => r.status === "Enrolled").length;
-  const pending = registrations.filter((r) => r.status === "Pending").length;
-  const waitlisted = registrations.filter((r) => r.status === "Waitlisted").length;
+  const enrolled = 0;
+  const pending = 0;
+  const waitlisted = 0;
 
   return (
     <div className="page-container">
@@ -50,7 +49,7 @@ export default function Registration() {
         <StatsCard
           icon={<HiOutlineIdentification className="w-5 h-5" />}
           label="Total Registrations"
-          value={registrations.length}
+          value={0}
           color="violet"
           delay={0}
         />
@@ -89,7 +88,7 @@ export default function Registration() {
       {/* Table */}
       <DataTable
         columns={columns}
-        data={registrations}
+        data={[]}
         searchPlaceholder="Search by student name, ID, or program..."
       />
     </div>

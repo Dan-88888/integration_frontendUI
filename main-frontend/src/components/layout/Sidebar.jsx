@@ -1,10 +1,10 @@
 import { Link, useLocation } from "react-router-dom";
 import { HiOutlineHome, HiOutlineClipboardList, HiOutlineIdentification, HiOutlineCalendar, HiOutlineMap, HiOutlineOfficeBuilding, HiOutlineChevronLeft, HiOutlineChevronRight } from "react-icons/hi";
 import { useState } from "react";
-import logo from "../assets/logo.png";
+import logo from "../../assets/logo.png";
 
 const navItems = [
-  { path: "/", label: "Dashboard", icon: <HiOutlineHome className="w-5 h-5" /> },
+  { path: "/dashboard", label: "Dashboard", icon: <HiOutlineHome className="w-5 h-5" /> },
   { path: "/admission", label: "Admission", icon: <HiOutlineClipboardList className="w-5 h-5" /> },
   { path: "/registration", label: "Registration", icon: <HiOutlineIdentification className="w-5 h-5" /> },
   { path: "/scheduling", label: "Scheduling", icon: <HiOutlineCalendar className="w-5 h-5" /> },

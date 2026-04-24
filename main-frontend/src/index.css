@@ -3,6 +3,17 @@
 @tailwind utilities;
 
 @layer base {
+  /* Hide browser-native password reveal button */
+  input::-ms-reveal,
+  input::-ms-clear {
+    display: none;
+  }
+  input[type="password"]::-webkit-credentials-auto-fill-button,
+  input[type="password"]::-webkit-strong-password-auto-fill-button {
+    display: none !important;
+    visibility: hidden;
+  }
+
   * {
     margin: 0;
     padding: 0;

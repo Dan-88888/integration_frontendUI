@@ -1,10 +1,9 @@
 import { useState } from "react";
 import { HiOutlineCalendar, HiOutlineLocationMarker, HiOutlineUserGroup, HiOutlineBookOpen, HiOutlinePlus } from "react-icons/hi";
-import StatsCard from "../components/StatsCard";
-import DataTable from "../components/DataTable";
-import Card from "../components/Card";
-import SchedulingForm from "../components/SchedulingForm";
-import { schedules } from "../services/mockData";
+import StatsCard from "../components/ui/StatsCard";
+import DataTable from "../components/ui/DataTable";
+import Card from "../components/ui/Card";
+import SchedulingForm from "../components/forms/SchedulingForm";
 
 const columns = [
   { key: "courseCode", label: "Code" },
@@ -20,8 +19,8 @@ const columns = [
 export default function Scheduling() {
   const [showForm, setShowForm] = useState(false);
 
-  const uniqueRooms = [...new Set(schedules.map((s) => s.room))].length;
-  const uniqueInstructors = [...new Set(schedules.map((s) => s.instructor))].length;
+  const uniqueRooms = 0;
+  const uniqueInstructors = 0;
 
   return (
     <div className="page-container">
@@ -49,7 +48,7 @@ export default function Scheduling() {
         <StatsCard
           icon={<HiOutlineBookOpen className="w-5 h-5" />}
           label="Total Classes"
-          value={schedules.length}
+          value={0}
           color="cyan"
           delay={0}
         />
@@ -70,7 +69,7 @@ export default function Scheduling() {
         <StatsCard
           icon={<HiOutlineCalendar className="w-5 h-5" />}
           label="Total Units"
-          value={schedules.reduce((sum, s) => sum + s.units, 0)}
+          value={0}
           color="accent"
           delay={300}
         />
@@ -88,7 +87,7 @@ export default function Scheduling() {
       {/* Table */}
       <DataTable
         columns={columns}
-        data={schedules}
+        data={[]}
         searchPlaceholder="Search by course, instructor, or room..."
       />
     </div>

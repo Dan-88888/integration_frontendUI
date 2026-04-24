@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { HiOutlineMap, HiOutlineZoomIn, HiOutlineZoomOut, HiOutlineLocationMarker } from "react-icons/hi";
-import campusMap from "../assets/university/2d-map.png";
-import frontView from "../assets/university/3D ParSU Map.png";
+import campusMap from "../assets/images/maps/2d-map.png";
+import frontView from "../assets/images/maps/3d-map.png";
 
 export default function Map() {
   const [zoom, setZoom] = useState(1);

@@ -1,10 +1,9 @@
 import { useState } from "react";
 import { HiOutlineClipboardList, HiOutlineCheckCircle, HiOutlineClock, HiOutlineXCircle, HiOutlinePlus } from "react-icons/hi";
-import StatsCard from "../components/StatsCard";
-import DataTable from "../components/DataTable";
-import Card from "../components/Card";
-import AdmissionForm from "../components/AdmissionForm";
-import { students, dashboardStats } from "../services/mockData";
+import StatsCard from "../components/ui/StatsCard";
+import DataTable from "../components/ui/DataTable";
+import Card from "../components/ui/Card";
+import AdmissionForm from "../components/forms/AdmissionForm";
 
 const columns = [
   { key: "id", label: "Student ID" },
@@ -44,28 +43,28 @@ export default function Admission() {
         <StatsCard
           icon={<HiOutlineClipboardList className="w-5 h-5" />}
           label="Total Applicants"
-          value={dashboardStats.totalApplicants}
+          value={0}
           color="primary"
           delay={0}
         />
         <StatsCard
           icon={<HiOutlineCheckCircle className="w-5 h-5" />}
           label="Approved"
-          value={dashboardStats.approvedApplicants}
+          value={0}
           color="accent"
           delay={100}
         />
         <StatsCard
           icon={<HiOutlineClock className="w-5 h-5" />}
           label="Pending"
-          value={dashboardStats.pendingApplicants}
+          value={0}
           color="amber"
           delay={200}
         />
         <StatsCard
           icon={<HiOutlineXCircle className="w-5 h-5" />}
           label="Rejected"
-          value={dashboardStats.rejectedApplicants}
+          value={0}
           color="rose"
           delay={300}
         />
@@ -83,7 +82,7 @@ export default function Admission() {
       {/* Table */}
       <DataTable
         columns={columns}
-        data={students}
+        data={[]}
         searchPlaceholder="Search applicants by name, program, or ID..."
       />
     </div>
